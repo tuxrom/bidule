@@ -1,5 +1,5 @@
 # Image minimale : Node, les dépendances de production, le jeu. Le serveur sert aussi les fichiers statiques.
-FROM node:20-alpine
+FROM node:24-alpine
 WORKDIR /app
 ENV NODE_ENV=production PORT=8080 DATA_DIR=/data
 COPY package*.json ./
